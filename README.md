@@ -7,6 +7,8 @@
 
 ![](https://komarev.com/ghpvc/?username=your-github-username)
 
+||camo.githubusercontent.com^*6b6f6d617265762e636f6d
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-projects-dark.svg"><img src="assets/icon-projects.svg" width="20" align="texttop" alt=""></picture> [See the work](#-selected-projects) · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-talk-dark.svg"><img src="assets/icon-talk.svg" width="20" align="texttop" alt=""></picture> [Get in touch](#-lets-talk) · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-portfolio-dark.svg"><img src="assets/icon-portfolio.svg" width="20" align="texttop" alt=""></picture> [Portfolio](https://ardalanaskarian.github.io) · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-resume-dark.svg"><img src="assets/icon-resume.svg" width="20" align="texttop" alt=""></picture> [Résumé](https://ardalanaskarian.github.io/icons/resume.pdf)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-research-dark.svg"><img src="assets/icon-research.svg" width="30" align="texttop" alt=""></picture> &nbsp;Turning research questions into working systems
